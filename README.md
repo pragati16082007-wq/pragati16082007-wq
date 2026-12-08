@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Pragati Kushwaha 👋
 
-<!--
-**pragati16082007-wq/pragati16082007-wq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science Engineering Student
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About Me
+- 🌱 Currently learning Java and Data Structures & Algorithms.
+- 💡 Interested in Software Development and Problem Solving.
+- 📚 Improving my coding and technical skills every day.
+- 🎯 Working towards becoming a Software Developer.
+
+### Technical Skills
+- Languages: Java, C, C++
+- Core Concepts: Data Structures & Algorithms
+- Currently Exploring: Web Development
+
+### Connect With Me
+- LinkedIn : https://www.linkedin.com/in/pragati-kushwaha-044956366/
+
+
